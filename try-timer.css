@@ -1,0 +1,22 @@
+/* The preview's clock and its end card (Issue #398). Only classes: the site's policy
+   (style-src 'self') refuses inline style attributes. */
+.try-pill {
+  position: fixed; z-index: 9000; left: 50%; transform: translateX(-50%);
+  bottom: max(6px, env(safe-area-inset-bottom));
+  padding: 3px 12px; border-radius: 999px;
+  background: rgba(40, 40, 40, 0.82); color: #fff;
+  font: 600 13px/1.4 system-ui, sans-serif; pointer-events: none;
+}
+.try-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.try-card {
+  position: fixed; z-index: 10000; inset: 0; display: flex; align-items: center; justify-content: center;
+  background: #f5c13e; padding: 24px;
+}
+.try-card-box { max-width: 28em; text-align: center; color: #222; font: 400 18px/1.5 system-ui, sans-serif; }
+.try-card-box h2 { font-size: 1.6em; margin: 0 0 0.5em; }
+.try-card-link {
+  display: inline-block; margin: 0.6em 0; padding: 14px 24px; min-height: 44px; box-sizing: border-box;
+  background: #222; color: #fff; border-radius: 12px; font-weight: 700; text-decoration: none;
+}
+.try-card-link:focus-visible, .try-card-more:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+.try-card-more { display: block; color: #222; margin-top: 0.8em; }
